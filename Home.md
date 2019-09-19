@@ -1,3 +1,3 @@
 # Raid 51
 
-[GDD Skjal](https://drive.google.com/file/d/1zbJDslCM3glEUC6oG6cM5Zh-sd6-OoOQ/view?usp=sharing)
+Markmið leiksins Raid 51 er að brjótast inn í Area 51 og bjarga geimverunum sem er haldið þar.
