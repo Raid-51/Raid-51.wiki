@@ -4,7 +4,7 @@
 
 ### Tækniskólinn - Tölvubraut - 2019 - FORR3FL05EU
 
-![Mynd af leik](https://cdn.discordapp.com/attachments/566806197815214110/624237406127915009/DSC_0757.JPG)
+![Mynd af leik](https://raid-51.github.io/Raid-51/Image_1.jpg)
 
 ## Leikjarhönnun
 
