@@ -1,5 +1,3 @@
-# Verkefni 3
-
 ### Niðurhal
 [https://github.com/Raid-51/Raid-51/releases/tag/3.0](https://github.com/Raid-51/Raid-51/releases/tag/3.0)
 
