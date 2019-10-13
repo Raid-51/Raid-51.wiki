@@ -4,7 +4,7 @@
 ### Spilun leiks
 [https://youtu.be/6_PlavkxvoM](https://youtu.be/6_PlavkxvoM)
 
-### Það sem var gert fyrir Verkefni 3
+### Það sem var gert fyrir Verkefni 3 (milestone)
 [https://github.com/Raid-51/Raid-51/issues?utf8=%E2%9C%93&q=+is%3Aissue+milestone%3A%22Verkefni+3%22+](https://github.com/Raid-51/Raid-51/issues?utf8=%E2%9C%93&q=+is%3Aissue+milestone%3A%22Verkefni+3%22+)
 
 ### Tímamælingar
