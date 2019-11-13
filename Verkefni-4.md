@@ -2,7 +2,7 @@
 Ekki komið
 
 ### Spilun leiks
-Ekki komin
+[https://youtu.be/2MB1nRawr1M](https://youtu.be/2MB1nRawr1M)
 
 ### Það sem var gert fyrir Verkefni 4 (milestone)
 [https://github.com/Raid-51/Raid-51/milestone/2?closed=1](https://github.com/Raid-51/Raid-51/milestone/2?closed=1)
