@@ -4,7 +4,7 @@
 ### Spilun leiks
 [https://youtu.be/YK10eB5ZgQY](https://youtu.be/YK10eB5ZgQY)
 
-### Það sem var gert fyrir Verkefni 4 (milestone)
+### Það sem var gert fyrir Verkefni 5 (milestone)
 [https://github.com/Raid-51/Raid-51/milestone/3?closed=1](https://github.com/Raid-51/Raid-51/milestone/3?closed=1)
 
 ### Tímamælingar
