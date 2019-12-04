@@ -1,5 +1,5 @@
 ### Niðurhal
-
+[https://github.com/Raid-51/Raid-51/releases/tag/v1.0](https://github.com/Raid-51/Raid-51/releases/tag/v1.0)
 
 ### Spilun leiks
 [https://youtu.be/YK10eB5ZgQY](https://youtu.be/YK10eB5ZgQY)
